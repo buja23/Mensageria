@@ -1,0 +1,48 @@
+/* consumidor/src/App.css */
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: #20232a; /* Cor de fundo um pouco diferente */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.orders-list {
+  margin-top: 30px;
+  background-color: #2c303a;
+  padding: 20px;
+  border-radius: 8px;
+  min-width: 400px;
+  min-height: 200px;
+}
+
+.no-orders {
+  color: #888;
+}
+
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  border-bottom: 1px solid #444;
+}
+
+.order-item:last-child {
+  border-bottom: none;
+}
+
+.order-id {
+  font-weight: bold;
+}
+
+.order-status {
+  color: #61dafb;
+  font-style: italic;
+}
