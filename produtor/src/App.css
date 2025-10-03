@@ -1,59 +1,109 @@
 /* produtor/src/App.css */
+
+:root {
+  --bg-main: #1e2129;
+  --bg-secondary: #3d424d;
+  --text-primary: #ffffff;
+  --accent: #61dafb;
+  --input-bg: #2c303a;
+  --btn-bg: #61dafb;
+  --btn-text: #282c34;
+  --border-radius: 10px;
+  --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
 .App {
   text-align: center;
+  width: 100%;
 }
 
 .App-header {
-  background-color: #282c34;
+  background-color: var(--bg-main);
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  font-size: calc(12px + 1.5vmin);
+  padding: 2rem;
+  width: 100%;
 }
 
 .status-form {
   display: flex;
   flex-direction: column;
   gap: 20px;
-  background-color: #3d424d;
-  padding: 30px;
-  border-radius: 8px;
+  background-color: var(--bg-secondary);
+  padding: 2rem;
+  border-radius: var(--border-radius);
   min-width: 300px;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
 }
 
 .form-group {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 5px;
+  gap: 8px;
+  width: 100%;
 }
 
 label {
-  font-size: 0.8rem;
+  font-size: 0.9rem;
+  color: var(--text-primary);
 }
 
-input, select, button {
+input,
+select {
   width: 100%;
-  padding: 10px;
-  border-radius: 5px;
+  padding: 12px;
+  border-radius: 6px;
   border: none;
   font-size: 1rem;
-  box-sizing: border-box; /* Garante que o padding não aumente a largura */
+  background-color: var(--input-bg);
+  color: var(--text-primary);
+  box-sizing: border-box;
+}
+
+input::placeholder {
+  color: #999;
 }
 
 button {
-  background-color: #61dafb;
-  color: #282c34;
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+  font-size: 1rem;
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
   font-weight: bold;
   cursor: pointer;
+  transition: background-color 0.3s ease;
   margin-top: 10px;
+}
+
+button:hover {
+  background-color: #52c2e7;
 }
 
 .feedback-message {
   margin-top: 20px;
   font-size: 1rem;
-  color: #61dafb;
+  color: var(--accent);
+  text-align: center;
 }
